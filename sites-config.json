@@ -4,14 +4,14 @@
   "ads": {
     "banner": {
       "enabled": true,
-      "title": "تبلیغ ویژه",
+      "title": "تبلیغ",
       "image": "https://raw.githubusercontent.com/yojoke/mozi_config/main/ads/banner.png",
       "url": "https://ble.ir/mozi_extension",
       "label": "تبلیغات"
     },
     "mozi_card": {
       "enabled": true,
-      "title": "سایت پیشنهادی",
+      "title": "تبلیغات",
       "image": "https://raw.githubusercontent.com/yojoke/mozi_config/main/ads/mozi_card.png",
       "url": "https://ble.ir/mozi_extension",
       "label": "تبلیغ"
