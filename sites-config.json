@@ -5,14 +5,14 @@
     "banner": {
       "enabled": true,
       "title": "تبلیغ",
-      "image": "https://raw.githubusercontent.com/yojoke/mozi_config/main/ads/banner.png",
+      "image": "https://raw.githubusercontent.com/yojoke/mozi_config/main/ads/banner.webp",
       "url": "https://ble.ir/mozi_extension",
       "label": "تبلیغات"
     },
     "mozi_card": {
       "enabled": true,
       "title": "تبلیغات",
-      "image": "https://raw.githubusercontent.com/yojoke/mozi_config/main/ads/mozi_card.png",
+      "image": "https://raw.githubusercontent.com/yojoke/mozi_config/main/ads/mozi_card.webp",
       "url": "https://ble.ir/mozi_extension",
       "label": "تبلیغ"
     }
